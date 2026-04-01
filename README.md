@@ -12,7 +12,7 @@ This repository contains a Bash tool for archiving and compressing files. It pro
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Jdhdx/ARCHIVING-comprestion-bash-tool.git
+   git clone https://github.com/Jdhdx/ARCHIVING-comprestion-bash-tool.git](https://github.com/Jdhdx/ARCHIVING-comprestion-bash-tool.git
    cd ARCHIVING-comprestion-bash-tool
    ```
 2. Give execution permission to the script:
