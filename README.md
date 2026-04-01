@@ -17,45 +17,25 @@ This repository contains a Bash tool for archiving and compressing files. It pro
    ```
 2. Give execution permission to the script:
    ```bash
-   chmod +x compress_tool.sh
+   chmod +x ARCHIVING.sh
    ```
 
 ## Usage
 ### Archiving Files
 To archive files, run:
 ```bash
-./compress_tool.sh archive file1.txt file2.txt
+./ARCHIVING.sh 
 ```
 ### Compressing Files
 To compress a file, run:
 ```bash
-./compress_tool.sh compress filename.txt
+./ARCHIVING.sh then select from menu 2
 ```
 ### Archiving and Compressing Directories
 To archive and compress a directory, run:
 ```bash
-./compress_tool.sh compress-directory my_directory/
-```
-
-## Options
-- `-o, --output` : Specify output file name.
-- `-f, --format` : Specify the compression format (gzip, bzip2).
-- `-h, --help` : Display help information.
-
-## Examples
-- Compressing a single file:
-```bash
-./compress_tool.sh compress example.txt -o example.gz
-```
-- Archiving multiple files:
-```bash
-./compress_tool.sh archive file1.txt file2.txt -o archive.tar
+./ARCHIVING.sh
 ```
 
 ## Contributing
 Contributions are welcome! Please submit a pull request for any improvements or additional features.
-
-## License
-This project is licensed under the MIT License. See the LICENSE file for more information.
-
----
